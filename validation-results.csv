@@ -1,0 +1,4 @@
+test_id,test_case,reset,enable,input_a,input_b,expected,observed,pass_fail,evidence
+V01,Enable disabled,0,0,0,0,0,0,PASS,simulation_results.png
+V02,All conditions satisfied,0,1,1,1,1,1,PASS,simulation_results.png
+V03,Reset activated,1,1,1,1,0,0,PASS,simulation_results.png
